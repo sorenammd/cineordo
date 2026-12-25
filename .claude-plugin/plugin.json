@@ -1,13 +1,13 @@
 {
-  "name": "film-studio-kit",
-  "version": "0.3.0",
+  "name": "cineordo",
+  "version": "0.4.0",
   "description": "Writer-led AI film preproduction, character continuity, cinematic shot planning, sound design and a structured production handoff.",
   "author": {
-    "name": "Film Studio Kit contributors",
-    "url": "https://github.com/sorenammd/film-studio-kit"
+    "name": "CineOrdo contributors",
+    "url": "https://github.com/sorenammd/cineordo"
   },
-  "homepage": "https://github.com/sorenammd/film-studio-kit",
-  "repository": "https://github.com/sorenammd/film-studio-kit",
+  "homepage": "https://github.com/sorenammd/cineordo",
+  "repository": "https://github.com/sorenammd/cineordo",
   "license": "MIT",
   "keywords": [
     "filmmaking",

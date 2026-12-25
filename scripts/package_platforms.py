@@ -35,13 +35,13 @@ def build(out):
         base = Path(td)
         portable = base / "film-director"
         make_single(portable)
-        write_zip(portable, out / f"film-director-claude-chatgpt-v{VERSION}.zip", "film-director/")
+        write_zip(portable, out / f"cineordo-film-director-claude-chatgpt-v{VERSION}.zip", "film-director/")
         # Native package uses standalone entry so it can be copied as one unit.
         for label, path in [("claude-code", ".claude/skills"), ("antigravity-codex", ".agents/skills")]:
             clone = base / label
             shutil.copytree(portable, clone / path / "film-director")
             shutil.copy2(ROOT / "LICENSE", clone / "LICENSE")
-            write_zip(clone, out / f"film-studio-kit-{label}-v{VERSION}.zip")
+            write_zip(clone, out / f"cineordo-{label}-v{VERSION}.zip")
         for label, manifest in [("claude-code", ".claude-plugin/plugin.json"), ("antigravity", ".antigravity-plugin/plugin.json")]:
             native = base / (label + "-plugin")
             shutil.copytree(portable, native / "skills/film-director")
@@ -50,15 +50,15 @@ def build(out):
             shutil.copy2(ROOT / manifest, destination)
             shutil.copy2(ROOT / "LICENSE", native / "LICENSE")
             shutil.copytree(ROOT / "assets", native / "assets")
-            write_zip(native, out / f"film-studio-kit-{label}-plugin-v{VERSION}.zip")
+            write_zip(native, out / f"cineordo-{label}-plugin-v{VERSION}.zip")
         plugin = base / "plugin"
         shutil.copytree(portable, plugin / "skills/film-director")
         shutil.copy2(ROOT / "LICENSE", plugin / "LICENSE")
         shutil.copy2(ROOT / "plugin.json", plugin / "plugin.json")
         shutil.copytree(ROOT / "assets", plugin / "assets")
-        write_zip(plugin, out / f"film-studio-kit-chatgpt-plugin-v{VERSION}.zip")
+        write_zip(plugin, out / f"cineordo-chatgpt-plugin-v{VERSION}.zip")
         # Canonical independent roles for advanced users.
-        write_zip(ROOT / "skills", out / f"film-studio-kit-modular-skills-v{VERSION}.zip", "skills/")
+        write_zip(ROOT / "skills", out / f"cineordo-modular-skills-v{VERSION}.zip", "skills/")
         return sorted(out.glob(f"*-v{VERSION}.zip"))
 
 if __name__ == "__main__":

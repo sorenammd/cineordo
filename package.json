@@ -1,10 +1,10 @@
 {
-  "name": "film-studio-kit",
-  "version": "0.3.0",
+  "name": "cineordo",
+  "version": "0.4.0",
   "description": "A portable AI filmmaking preproduction studio with zero-dependency skill installer and manifest validator.",
   "type": "module",
   "bin": {
-    "film-studio-kit": "./bin/film-studio-kit.mjs"
+    "cineordo": "./bin/cineordo.mjs"
   },
   "files": [
     "bin/",
@@ -12,6 +12,7 @@
     "README.md",
     "LICENSE",
     "docs/platform-installation.md",
+    "docs/migration.md",
     "examples/",
     "assets/",
     "CONTRIBUTING.md"
@@ -25,11 +26,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sorenammd/film-studio-kit.git"
+    "url": "git+https://github.com/sorenammd/cineordo.git"
   },
-  "homepage": "https://github.com/sorenammd/film-studio-kit",
+  "homepage": "https://github.com/sorenammd/cineordo",
   "bugs": {
-    "url": "https://github.com/sorenammd/film-studio-kit/issues"
+    "url": "https://github.com/sorenammd/cineordo/issues"
   },
   "keywords": [
     "agent-skills",

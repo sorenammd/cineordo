@@ -1,6 +1,6 @@
 # Independent maintainer review
 
-Review baseline: main `3e01d8bd5defe5bbcdcfde6c0f5676ddb7b7ef72`, verified against GitHub with `git ls-remote origin refs/heads/main`. At the time of the independent review, work was isolated on `review/independent-audit`; no changes were pushed, published, submitted, generated or purchased. The approved review changes were subsequently integrated on main; the public npm package and tagged release remain 0.3.0.
+Review baseline: main `3e01d8bd5defe5bbcdcfde6c0f5676ddb7b7ef72`, verified against GitHub with `git ls-remote origin refs/heads/main`. At the time of the independent review, work was isolated on `review/independent-audit`; no changes were pushed, published, submitted, generated or purchased. The approved review changes were subsequently integrated on main; at that point the public npm package and tagged release remained 0.3.0 under the original name. This record preserves the historical commands and artifact names.
 
 ## Assessment
 

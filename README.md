@@ -2,15 +2,17 @@
   <img src="assets/readme/studio-hero.jpg" alt="AI-generated illustration of a cinema camera, film slate and warm studio lighting" width="100%">
 </p>
 
-<h1 align="center">Film Studio Kit</h1>
+<h1 align="center">CineOrdo</h1>
 
 <div align="center">
 
-[![npm version](https://img.shields.io/npm/v/film-studio-kit?style=flat-square&color=38a89d)](https://www.npmjs.com/package/film-studio-kit)
-[![Skills.sh](https://img.shields.io/badge/Skills.sh-film--director-17283e?style=flat-square)](https://skills.sh/sorenammd/film-studio-kit/film-director)
+[![npm version](https://img.shields.io/npm/v/cineordo?style=flat-square&color=38a89d)](https://www.npmjs.com/package/cineordo)
+[![Skills.sh](https://img.shields.io/badge/Skills.sh-film--director-17283e?style=flat-square)](https://skills.sh/sorenammd/cineordo/film-director)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38a89d?style=flat-square)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-43853d?style=flat-square)](https://nodejs.org/)
-[![GitHub release](https://img.shields.io/github/v/release/sorenammd/film-studio-kit?style=flat-square)](https://github.com/sorenammd/film-studio-kit/releases)
+[![GitHub release](https://img.shields.io/github/v/release/sorenammd/cineordo?style=flat-square)](https://github.com/sorenammd/cineordo/releases)
+
+**Orchestrate the vision.**
 
 **An open-source AI filmmaking preproduction studio for screenwriters, creators and video-generation agents.**
 
@@ -20,15 +22,15 @@
 
 The studio header and storyboard are AI-generated promotional illustrations, not photographs of a real production.
 
-> **Development status:** The main branch includes post-v0.3.0 audit and hardening changes. Published npm and GitHub release artifacts remain v0.3.0; rebuild from the current source to test the unreleased improvements.
+> **CineOrdo 0.4.0:** The project has a new name and includes the independent hardening audit. Existing installations and historical downloads remain available; see the [migration guide](docs/migration.md).
 
-## What is Film Studio Kit?
+## What is CineOrdo?
 
-Film Studio Kit is a portable collection of Agent Skills that turns a rough idea into a coherent film production plan. Instead of asking a video model to invent an entire film in a single prompt, it gives your AI assistant the responsibilities of a small film studio: interviewing the writer, building the story, designing characters, planning shots, directing performances, organizing the edit and sound, and checking the handoff before generation.
+CineOrdo is a portable collection of Agent Skills that turns a rough idea into a coherent film production plan. Instead of asking a video model to invent an entire film in a single prompt, it gives your AI assistant the responsibilities of a small film studio: interviewing the writer, building the story, designing characters, planning shots, directing performances, organizing the edit and sound, and checking the handoff before generation.
 
 It is designed for short films, narrative social content, cinematic ads, trailers, tutorials, documentaries, product demos and experiments. The **screenwriter remains the decision-maker**. The agent proposes ideas and asks for missing choices; it does not silently lock important creative decisions or spend generation credits.
 
-| Traditional one-prompt workflow | Film Studio Kit |
+| Traditional one-prompt workflow | CineOrdo |
 |---|---|
 | A loose idea becomes a long video prompt | A writer-approved brief becomes a structured production plan |
 | Faces, voices, costumes and setting can drift | Stable character and asset IDs connect the same identities across shots |
@@ -41,16 +43,16 @@ It is designed for short films, narrative social content, cinematic ads, trailer
 Install the self-contained **film-director** skill using the Skills.sh CLI:
 
 ```sh
-npx skills add sorenammd/film-studio-kit --skill film-director
+npx skills add sorenammd/cineordo --skill film-director
 ```
 
 Or use the published npm installer:
 
 ```sh
-npx film-studio-kit install codex
+npx cineordo install codex
 # Other local targets:
-npx film-studio-kit install claude-code
-npx film-studio-kit install antigravity
+npx cineordo install claude-code
+npx cineordo install antigravity
 ```
 
 The Node CLI requires Node.js 18+ and has zero third-party runtime dependencies. No Python, API key, paid service or background daemon is required for normal skill installation. The agent itself is supplied by your chosen platform.
@@ -67,24 +69,24 @@ Choose the method that matches your environment. All paths use the same self-con
 
 | Platform | Recommended path | Package / guide |
 |---|---|---|
-| Claude chat | Upload standalone skill ZIP through Customize/Skills | [Skill ZIP](https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-director-claude-chatgpt-v0.3.0.zip) |
+| Claude chat | Upload standalone skill ZIP through Customize/Skills | [Skill ZIP](https://github.com/sorenammd/cineordo/releases/download/v0.4.0/cineordo-film-director-claude-chatgpt-v0.4.0.zip) |
 | Claude Code | Native plugin or npm installer | [Installation guide](docs/platform-installation.md#native-claude-code-plugin) |
-| Google Antigravity | Native plugin or npm installer | [Plugin ZIP](https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-antigravity-plugin-v0.3.0.zip) |
-| ChatGPT | Standalone skill or portable plugin ZIP, where imports are available | [Plugin ZIP](https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-chatgpt-plugin-v0.3.0.zip) |
+| Google Antigravity | Native plugin or npm installer | [Plugin ZIP](https://github.com/sorenammd/cineordo/releases/download/v0.4.0/cineordo-antigravity-plugin-v0.4.0.zip) |
+| ChatGPT | Standalone skill or portable plugin ZIP, where imports are available | [Plugin ZIP](https://github.com/sorenammd/cineordo/releases/download/v0.4.0/cineordo-chatgpt-plugin-v0.4.0.zip) |
 | Codex | Skills.sh or npm installer | [Installation guide](docs/platform-installation.md#chatgpt-and-codex) |
 
 <details>
 <summary><strong>Native Claude Code plugin</strong></summary>
 
 ```sh
-claude plugin marketplace add sorenammd/film-studio-kit
-claude plugin install film-studio-kit@film-studio-kit-marketplace
+claude plugin marketplace add sorenammd/cineordo
+claude plugin install cineordo@cineordo-marketplace
 ```
 
-Invoke `/film-studio-kit:film-director` in Claude Code. In the interactive chat, use:
+Invoke `/cineordo:film-director` in Claude Code. In the interactive chat, use:
 
 ```text
-/plugin install film-studio-kit@film-studio-kit-marketplace
+/plugin install cineordo@cineordo-marketplace
 ```
 
 </details>
@@ -93,7 +95,7 @@ Invoke `/film-studio-kit:film-director` in Claude Code. In the interactive chat,
 <summary><strong>Native Antigravity plugin</strong></summary>
 
 ```sh
-agy plugin install https://github.com/sorenammd/film-studio-kit
+agy plugin install https://github.com/sorenammd/cineordo
 ```
 
 Invoke `/film-director`. If your client supports local plugin bundles, use the release ZIP.
@@ -103,7 +105,7 @@ Invoke `/film-director`. If your client supports local plugin bundles, use the r
 <details>
 <summary><strong>ChatGPT and Claude chat (ZIP import)</strong></summary>
 
-Download the [standalone skill ZIP](https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-director-claude-chatgpt-v0.3.0.zip) and upload via the available Skills interface. ChatGPT additionally has a [portable plugin ZIP](https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-chatgpt-plugin-v0.3.0.zip) for private plugin import when supported. Account availability and organization policies vary. If imports are unavailable, see the manual fallback in the [installation guide](docs/platform-installation.md#manual-fallback-and-validation).
+Download the [standalone skill ZIP](https://github.com/sorenammd/cineordo/releases/download/v0.4.0/cineordo-film-director-claude-chatgpt-v0.4.0.zip) and upload via the available Skills interface. ChatGPT additionally has a [portable plugin ZIP](https://github.com/sorenammd/cineordo/releases/download/v0.4.0/cineordo-chatgpt-plugin-v0.4.0.zip) for private plugin import when supported. Account availability and organization policies vary. If imports are unavailable, see the manual fallback in the [installation guide](docs/platform-installation.md#manual-fallback-and-validation).
 
 </details>
 
@@ -111,20 +113,20 @@ Download the [standalone skill ZIP](https://github.com/sorenammd/film-studio-kit
 <summary><strong>Installer options and pinned release</strong></summary>
 
 ```sh
-npx film-studio-kit install codex --project /path/to/project
-npx film-studio-kit install claude-code --global
-npx film-studio-kit install antigravity --dry-run
+npx cineordo install codex --project /path/to/project
+npx cineordo install claude-code --global
+npx cineordo install antigravity --dry-run
 ```
 
-The installer refuses to overwrite existing skills and rejects symlink destinations. You can also use the exact published v0.3.0 tarball:
+The installer refuses to overwrite existing skills and rejects symlink destinations. You can also use the exact published v0.4.0 tarball:
 
 ```sh
-npx --yes --package=https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-0.3.0.tgz film-studio-kit install codex
+npx --yes --package=https://github.com/sorenammd/cineordo/releases/download/v0.4.0/cineordo-0.4.0.tgz cineordo install codex
 ```
 
 </details>
 
-**Distribution status:** npm and Skills.sh are public. Native Claude Code and Antigravity plugin packages have passed their respective validators. ChatGPT and Claude chat ZIPs are available for supported imports; these are not official vendor marketplace listings or assurances that every account can import them. See the [full platform guide](docs/platform-installation.md) and [release downloads](https://github.com/sorenammd/film-studio-kit/releases).
+**Distribution status:** CineOrdo is distributed through npm and GitHub; the Skills.sh CLI installs directly from the repository. Native Claude Code and Antigravity plugin packages have passed their respective validators. ChatGPT and Claude chat ZIPs are available for supported imports; these are not official vendor marketplace listings or assurances that every account can import them. See the [full platform guide](docs/platform-installation.md) and [release downloads](https://github.com/sorenammd/cineordo/releases).
 
 ## How it works
 
@@ -222,7 +224,7 @@ Review the [handoff contract](skills/film-director/references/handoff-contract.m
 ## Validate a manifest
 
 ```sh
-npx film-studio-kit validate path/to/manifest.json
+npx cineordo validate path/to/manifest.json
 ```
 
 From a repository checkout:
@@ -243,7 +245,7 @@ The Node validator checks bundled structural rules and semantic consistency; it 
 ## Repository structure
 
 ```text
-film-studio-kit/
+cineordo/
 ├── skills/
 │   ├── film-director/        # Self-contained entry point
 │   │   ├── SKILL.md
@@ -285,6 +287,6 @@ For packaging and supported install targets, see [platform installation](docs/pl
 
 ## License
 
-[MIT](LICENSE) • Film Studio Kit is open-source and independent of the host platforms named in this documentation.
+[MIT](LICENSE) • CineOrdo is open-source and independent of the host platforms named in this documentation.
 
 <p align="center"><strong>Plan the story. Direct every shot. Generate only what has been approved.</strong></p>

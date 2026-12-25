@@ -1,3 +1,3 @@
-# Film Studio Kit — agent instructions
+# CineOrdo — agent instructions
 Use this repository as a portable film preproduction workflow. For a new concept, load `skills/film-director/SKILL.md`. Begin by gathering the writer's mandatory intake and character specification; only ask for missing fields. Use all relevant specialist roles, not all files by default. Creative decisions, script, art/character bibles, technical shot plan, audio and machine manifest are separate, synchronized deliverables. Ask writer to lock or delegate critical decisions. Do not generate or publish video merely because a plan was requested. 
 All example text and templates are original fictional material; do not insert personal or confidential information. Use original music or authorized source material; no copying protected works. Verify current platform/model guidance at time of use. Never claim external success without checking.

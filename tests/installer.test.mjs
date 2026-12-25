@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import {join,resolve,dirname} from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),cli=join(root,'bin/film-studio-kit.mjs');
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),cli=join(root,'bin/cineordo.mjs');
 const run=(...args)=>spawnSync(process.execPath,[cli,...args],{encoding:'utf8'});
 for(const [target,dir] of [['claude-code','.claude'],['antigravity','.agents'],['codex','.agents']]){
  test(target+' dry-run, install and collision protection',()=>{
@@ -28,7 +28,7 @@ test('reject illegal scope combination',()=>assert.equal(run('install','codex','
 test('CLI validator on example',()=>assert.equal(run('validate',join(root,'examples/coffee-mystery/manifest.json')).status,0));
 test('public plugin manifests',()=>{
  const get=p=>JSON.parse(readFileSync(join(root,p),'utf8')),version=get('package.json').version;
- for(const p of ['plugin.json','.antigravity-plugin/plugin.json','.claude-plugin/plugin.json']){assert.equal(get(p).version,version);assert.equal(get(p).name,'film-studio-kit');}
+ for(const p of ['plugin.json','.antigravity-plugin/plugin.json','.claude-plugin/plugin.json']){assert.equal(get(p).version,version);assert.equal(get(p).name,'cineordo');}
  assert.equal(get('.claude-plugin/marketplace.json').plugins[0].source,'./');
  assert.equal(Object.keys(get('package.json').dependencies??{}).length,0);
 });

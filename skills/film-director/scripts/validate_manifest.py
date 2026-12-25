@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mechanical review of the Film Studio Kit manifest. No video generation or network."""
+"""Mechanical review of the CineOrdo manifest. No video generation or network."""
 import argparse, json, sys, importlib.util
 from pathlib import Path
 

@@ -7,11 +7,11 @@ import { validate } from '../skills/film-director/scripts/validate-manifest.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const version = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')).version;
-const help = `Film Studio Kit ${version}
+const help = `CineOrdo ${version}
 Usage:
-  film-studio-kit install <claude-code|antigravity|codex> [--project DIR | --global] [--dry-run]
-  film-studio-kit validate MANIFEST.json
-  film-studio-kit --version
+  cineordo install <claude-code|antigravity|codex> [--project DIR | --global] [--dry-run]
+  cineordo validate MANIFEST.json
+  cineordo --version
 Installs one self-contained director skill with 15 specialist roles.
 No Python, dependencies, network or postinstall scripts are needed.
 `;
