@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme/studio-hero.jpg" alt="Photorealistic cinema camera, film slate and warm studio lighting" width="100%">
+  <img src="assets/readme/studio-hero.jpg" alt="AI-generated illustration of a cinema camera, film slate and warm studio lighting" width="100%">
 </p>
 
 <h1 align="center">Film Studio Kit</h1>
@@ -17,6 +17,10 @@
 [Quick start](#quick-start) · [Platform installation](#platform-installation) · [Workflow](#how-it-works) · [Example](#see-a-complete-example) · [All 16 skills](#the-creative-team) · [Contribute](#contributing)
 
 </div>
+
+The studio header and storyboard are AI-generated promotional illustrations, not photographs of a real production.
+
+> **Development status:** The main branch includes post-v0.3.0 audit and hardening changes. Published npm and GitHub release artifacts remain v0.3.0; rebuild from the current source to test the unreleased improvements.
 
 ## What is Film Studio Kit?
 
@@ -77,10 +81,10 @@ claude plugin marketplace add sorenammd/film-studio-kit
 claude plugin install film-studio-kit@film-studio-kit-marketplace
 ```
 
-Invoke `/film-studio-kit:film-director` in Claude Code. Recent versions may also accept:
+Invoke `/film-studio-kit:film-director` in Claude Code. In the interactive chat, use:
 
 ```text
-/plugin install film-studio-kit --marketplace sorenammd/film-studio-kit
+/plugin install film-studio-kit@film-studio-kit-marketplace
 ```
 
 </details>
@@ -155,7 +159,7 @@ The generation-handoff role translates the approved creative plan into provider-
 
 ## See a complete example
 
-**The Morning Cup** is a fictional, original 15-second cozy-comedy mystery for vertical Instagram Reels. A paper star falls out of a tin, Mira follows the clue, and discovers her missing cup. The four AI-generated, photorealistic storyboard panels below visualize the written plan. They are promotional planning illustrations, not produced video, approved character references, or a change to the example’s original stylized 3D art direction.
+**The Morning Cup** is a fictional, original 15-second cozy-comedy mystery for vertical Instagram Reels. A paper star falls out of a tin, Mira follows the clue, and discovers her missing cup. The four AI-generated, photorealistic storyboard panels below visualize the written plan. They are promotional planning illustrations with portrait-oriented panels rather than final 9:16 frames; the staged star and character details are approximate. They are not produced video, approved character references, or a change to the example’s original stylized 3D art direction.
 
 <img src="assets/readme/morning-cup-storyboard.jpg" alt="AI-generated photorealistic four-shot storyboard: paper star, barista noticing an empty hook, cup on shelf, barista smiling" width="100%">
 
@@ -234,7 +238,7 @@ For optional full JSON Schema checking with Python and `jsonschema` installed:
 python skills/film-director/scripts/validate_manifest.py examples/coffee-mystery/manifest.json --schema
 ```
 
-The Node validator checks semantic consistency; it is not full schema validation, artistic review, legal clearance or permission to generate. If the runtime is unavailable, record validation as unrun.
+The Node validator checks bundled structural rules and semantic consistency; it is not a general JSON Schema engine, artistic review, legal clearance or permission to generate. If the runtime is unavailable, record validation as unrun.
 
 ## Repository structure
 
@@ -264,7 +268,7 @@ film-studio-kit/
 - **Rights-conscious:** plan original or properly authorized assets and never assume a license.
 - **Honest about uncertainty:** platform trends, model limits and availability change; the kit supplies a planning method, not a success guarantee.
 
-This project does not generate or publish video, provide media assets, run a hosted studio, or require a subscription. The research reference snapshot is 2026-12-25; consult current primary documentation during real productions.
+This project does not generate or publish video, provide production-ready media assets, run a hosted studio, or require a subscription. The research reference snapshot is 2026-12-25; consult current primary documentation during real productions.
 
 ## Contributing
 

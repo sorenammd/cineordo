@@ -3,8 +3,10 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
+import { checkSchema } from './schema-check.mjs';
 import { isDeepStrictEqual } from 'node:util';
 
+const schema=JSON.parse(readFileSync(new URL('../assets/production-manifest.schema.json',import.meta.url),'utf8'));
 const fields=['brief','writer_decisions','characters','assets','beats','scenes','shots','audio_cues','variants','qa'];
 const required=['concept','objective','audience','platform','placement','genre','narrative_style','visual_style','tone','language','runtime_ms','aspect_ratio','characters','ending_intent','audio_policy','content_boundaries','budget_constraints','accessibility','reference_policy','hook'];
 const collections=['characters','assets','beats','scenes','shots','audio_cues','variants'];
@@ -17,6 +19,7 @@ const cleared=x=>['original','cleared'].includes(x);
 export function validate(d) {
  const errs=[], err=s=>errs.push(s);
  if(!obj(d))return ['manifest must be an object'];
+ const structural=checkSchema(d,schema);if(structural.length)return structural;
  if(d.schema_version!=='1.0.0')err('unsupported schema_version');
  const missing=fields.filter(f=>!(f in d));if(missing.length)return [...errs,'missing top-level fields: '+missing.join(', ')];
  for(const f of ['brief','writer_decisions','qa'])if(!obj(d[f]))return [...errs,f+' must be an object'];
@@ -37,6 +40,8 @@ export function validate(d) {
   for(const f of required.filter(f=>!['characters','runtime_ms'].includes(f)))if(decs.get(f)?.status==='confirmed'&&!isDeepStrictEqual(decs.get(f).value,b[f]))err('confirmed decision differs from brief: '+f);
   if(decs.get('runtime_ms')?.status==='confirmed'&&decs.get('runtime_ms').value!==String(runtime))err('confirmed runtime differs from brief');
  }
+ const jsonMatches=(value,expected)=>{try{return isDeepStrictEqual(JSON.parse(value),expected);}catch{return false;}};
+ if(ready&&decs.get('characters')?.status==='confirmed'&&!jsonMatches(decs.get('characters').value,list(d.characters).map(c=>({id:c.id,name:c.name}))))err('confirmed characters differs from cast');
  function ref(label,k,id){const x=ids[k].get(id);if(!x)err(label+': unknown '+k+' ID '+id);return x;}
  function asset(label,id){const a=ref(label,'assets',id);if(!a)return;
   if(!rights.includes(a.rights_status))err(label+': unknown rights status');
@@ -52,7 +57,7 @@ export function validate(d) {
   for(const f of ['mode','language','accent','register','timbre','pace','diction','delivery'])if(!known(v[f]))err(id+': missing voice '+f);
   if(!['speaking','voiceover','silent'].includes(v.mode))err(id+': invalid voice mode');
   if(ready){for(const f of ['age','face','body','voice']){const row=decs.get(id+'.'+f);if(!isDecision(row))err(id+': writer decision missing for '+f);
-    if(f!=='voice'&&row?.status==='confirmed'&&!isDeepStrictEqual(row.value,c[f]))err(id+': confirmed '+f+' differs from character');}
+    if(row?.status==='confirmed'&&!(f==='voice'?jsonMatches(row.value,c.voice):isDeepStrictEqual(row.value,c[f])))err(id+': confirmed '+f+' differs from character');}
    if(!cleared(c.rights_status))err(id+': character rights unresolved');
    if(c.identity_type==='real'&&c.rights_status!=='cleared')err(id+': real character requires cleared rights');
   }
@@ -88,6 +93,6 @@ export function validate(d) {
  return errs;
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
- try{const path=process.argv[2];if(!path)throw new Error('Usage: node validate-manifest.mjs MANIFEST.json');const e=validate(JSON.parse(readFileSync(path,'utf8')));if(e.length){console.error('FAIL\n- '+e.join('\n- '));process.exitCode=1;}else console.log('PASS: semantic checks only; creative, rights and actual assets require review.');}
+ try{const path=process.argv[2];if(!path)throw new Error('Usage: node validate-manifest.mjs MANIFEST.json');const e=validate(JSON.parse(readFileSync(path,'utf8')));if(e.length){console.error('FAIL\n- '+e.join('\n- '));process.exitCode=1;}else console.log('PASS: bundled structure and semantic checks; creative, rights and actual assets require review.');}
  catch(e){console.error('INVALID: '+e.message);process.exitCode=1;}
 }

@@ -19,7 +19,7 @@ class ManifestTests(unittest.TestCase):
     def test_short_clip(self):self.d['shots'][0]['generation']['clip_duration_ms']=1000;self.check('source clip too short')
     def test_prohibited(self):self.d['assets'][0]['rights_status']='prohibited';self.check('prohibited asset')
     def test_ready_gate(self):self.d['status']='ready_for_generation';self.check('locked writer decisions');self.check('passed QA')
-    def test_missing_voice(self):del self.d['characters'][0]['voice']['timbre'];self.check('missing voice timbre')
+    def test_missing_voice(self):del self.d['characters'][0]['voice']['timbre'];self.check('timbre')
     def test_silent(self):self.d['brief']['audio_policy']='silent';self.check('non-silence cue')
     def test_invalid_fades(self):self.d['audio_cues'][1]['fade_in_ms']=4000;self.check('invalid cue fade')
     def test_ready_control(self):
@@ -33,6 +33,18 @@ class ManifestTests(unittest.TestCase):
         self.d['status']='ready_for_generation';self.d['assets'][0]['rights_status']='pending';self.check('unresolved asset rights')
     def test_ready_planned_dependency(self):
         self.d['status']='ready_for_generation';self.d['shots'][0]['generation']['pre_generation_dependencies']=[];self.check('planned reference missing')
+    def test_confirmed_voice_drift(self):
+        self.test_ready_control();self.d['characters'][0]['voice']['timbre']='Different voice';self.check('confirmed voice differs')
+    def test_confirmed_cast_removed(self):
+        self.test_ready_control();self.d['characters']=[]
+        for shot in self.d['shots']:shot['character_ids']=[]
+        self.check('confirmed characters differs')
+    def test_malformed_inputs_return_diagnostics(self):
+        for key,value in [('brief',[]),('qa',None),('writer_decisions',42)]:
+            with self.subTest(key=key):
+                d=copy.deepcopy(SAMPLE);d[key]=value;self.assertTrue(m.validate(d))
+    def test_invalid_reference_list(self):
+        self.d['shots'][0]['reference_ids']={};self.check('schema')
     def test_variants_required(self):
-        self.d['variants']=[];self.check('at least one shot')
+        self.d['variants']=[];self.check('minItems')
 if __name__=='__main__':unittest.main()

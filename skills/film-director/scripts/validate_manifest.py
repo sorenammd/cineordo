@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Mechanical review of the Film Studio Kit manifest. No video generation or network."""
-import argparse, json, sys
+import argparse, json, sys, importlib.util
 from pathlib import Path
 
+_spec=importlib.util.spec_from_file_location('film_schema_check',Path(__file__).with_name('schema_check.py'))
+_checker=importlib.util.module_from_spec(_spec);_spec.loader.exec_module(_checker)
+SCHEMA=json.loads((Path(__file__).resolve().parents[1]/'assets/production-manifest.schema.json').read_text(encoding='utf-8'))
 REQUIRED_DECISIONS={'concept','objective','audience','platform','placement','genre','narrative_style','visual_style','tone','language','runtime_ms','aspect_ratio','characters','ending_intent','audio_policy','content_boundaries','budget_constraints','accessibility','reference_policy','hook'}
 ROUTES={'text_to_video','image_to_video','first_last_frame','reference_conditioned','actual_footage','post_composite','manual'}
 RIGHTS={'original','cleared','pending','prohibited'}
@@ -11,6 +14,8 @@ def validate(d):
     errors=[]
     def err(s): errors.append(s)
     if not isinstance(d,dict): return ['manifest must be an object']
+    structural=_checker.check_schema(d,SCHEMA)
+    if structural:return structural
     if d.get('schema_version')!='1.0.0':err('unsupported schema_version')
     if FIELDS-set(d):return errors+['missing top-level fields: '+', '.join(sorted(FIELDS-set(d)))]
     def index(collection):
@@ -46,6 +51,11 @@ def validate(d):
                 err('confirmed decision differs from brief: '+field)
         if decs.get('runtime_ms',{}).get('status')=='confirmed' and decs['runtime_ms'].get('value')!=str(runtime):
             err('confirmed runtime differs from brief')
+    def json_matches(value,expected):
+        try:return json.loads(value)==expected
+        except (ValueError,TypeError):return False
+    if ready and decs.get('characters',{}).get('status')=='confirmed' and not json_matches(decs['characters']['value'],[{'id':c['id'],'name':c['name']} for c in d['characters']]):
+        err('confirmed characters differs from cast')
     def ref(label,category,key):
         if key not in ids[category]:err(f'{label}: unknown {category} ID {key}');return None
         return ids[category][key]
@@ -77,7 +87,7 @@ def validate(d):
                 row=decs.get(f'{cid}.{field}',{})
                 if row.get('status') not in ('confirmed','delegated') or not row.get('value') or not row.get('source'):
                     err(f'{cid}: writer decision missing for {field}')
-                if field!='voice' and row.get('status')=='confirmed' and row.get('value')!=c.get(field):
+                if row.get('status')=='confirmed' and not (json_matches(row.get('value'),c['voice']) if field=='voice' else row.get('value')==c.get(field)):
                     err(f'{cid}: confirmed {field} differs from character')
             if c.get('rights_status') not in ('original','cleared'):err(cid+': character rights unresolved')
             if c.get('identity_type')=='real' and c.get('rights_status')!='cleared':err(cid+': real character requires cleared rights')

@@ -41,7 +41,7 @@ and symlink destinations. Alternatively, install the package into a project
 using `npm install --save-dev <tarball-url>`, then run `npx film-studio-kit install codex`.
 Direct registry installation of version 0.3.0 has been verified.
 Use `npx film-studio-kit validate path/to/manifest.json` after installation.
-The verifier is semantic, not full JSON Schema validation.
+The verifier checks bundled structural rules and semantic consistency, not arbitrary JSON Schema.
 
 ## Native Claude Code plugin
 
@@ -99,3 +99,7 @@ node skills/film-director/scripts/validate-manifest.mjs examples/coffee-mystery/
 
 The Python validator remains optional for full JSON Schema checking; no
 Python is needed for the Node installer, semantic checks, or native plugin.
+
+## Rebuilding archives locally
+Run `python3 scripts/package_platforms.py --out /path/to/new-output-directory` from a checkout. This builds seven archives, including standalone native Claude Code and Antigravity plugin bundles. Existing versioned archives are refused. This does not replace public v0.3.0 downloads, publish a release, or establish vendor approval.
+Skills.sh is a separate third-party installer with its own dependencies, network use and telemetry; the zero-dependency claim applies to this repository's Node CLI. Review its source and select an explicit version for reproducible use. Local source and packed-package testing do not prove the current public registry artifact is identical to a review branch.

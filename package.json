@@ -3,14 +3,46 @@
   "version": "0.3.0",
   "description": "A portable AI filmmaking preproduction studio with zero-dependency skill installer and manifest validator.",
   "type": "module",
-  "bin": {"film-studio-kit": "./bin/film-studio-kit.mjs"},
-  "files": ["bin/", "skills/", "README.md", "LICENSE", "docs/platform-installation.md", "examples/"],
-  "engines": {"node": ">=18"},
-  "scripts": {"test": "node --test tests/*.test.mjs", "sync-roles": "node scripts/sync-roles.mjs"},
-  "repository": {"type": "git", "url": "git+https://github.com/sorenammd/film-studio-kit.git"},
+  "bin": {
+    "film-studio-kit": "./bin/film-studio-kit.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md",
+    "LICENSE",
+    "docs/platform-installation.md",
+    "examples/",
+    "assets/",
+    "CONTRIBUTING.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "sync-roles": "node scripts/sync-roles.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sorenammd/film-studio-kit.git"
+  },
   "homepage": "https://github.com/sorenammd/film-studio-kit",
-  "bugs": {"url": "https://github.com/sorenammd/film-studio-kit/issues"},
-  "keywords": ["agent-skills", "filmmaking", "screenwriting", "ai-video", "claude", "codex", "antigravity", "chatgpt"],
+  "bugs": {
+    "url": "https://github.com/sorenammd/film-studio-kit/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "filmmaking",
+    "screenwriting",
+    "ai-video",
+    "claude",
+    "codex",
+    "antigravity",
+    "chatgpt"
+  ],
   "license": "MIT",
-  "publishConfig": {"access": "public"}
+  "publishConfig": {
+    "access": "public"
+  }
 }

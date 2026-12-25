@@ -32,3 +32,13 @@ test('public plugin manifests',()=>{
  assert.equal(get('.claude-plugin/marketplace.json').plugins[0].source,'./');
  assert.equal(Object.keys(get('package.json').dependencies??{}).length,0);
 });
+
+test('reject dangling skill collision and symlinked skills parent',()=>{
+ const p=mkdtempSync(join(tmpdir(),'film-kit-test-'));try{
+  mkdirSync(join(p,'.agents','skills'),{recursive:true});
+  symlinkSync(join(p,'absent'),join(p,'.agents','skills','film-director'),'dir');
+  assert.equal(run('install','codex','--project',p).status,1);
+  const q=join(p,'second');mkdirSync(q);symlinkSync(join(p,'.agents','skills'),join(q,'.agents'),'dir');
+  assert.equal(run('install','codex','--project',q,'--dry-run').status,1);
+ }finally{rmSync(p,{recursive:true,force:true});}
+});

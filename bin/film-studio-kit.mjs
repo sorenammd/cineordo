@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { cpSync, existsSync, lstatSync, mkdirSync, readFileSync, realpathSync } from 'node:fs';
+import { cpSync, existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
 import { homedir } from 'node:os';
@@ -23,7 +23,7 @@ function main(args) {
   if(args[0]==='validate' && args.length===2) {
     const problems=validate(JSON.parse(readFileSync(resolve(args[1]),'utf8')));
     if(problems.length){ console.error('FAIL\n- '+problems.join('\n- ')); return 1; }
-    console.log('PASS: semantic checks only. Creative, rights, assets and full JSON Schema require separate review.');return 0;
+    console.log('PASS: bundled structure and semantic checks. Creative, rights, assets and authorization require separate review.');return 0;
   }
   const [cmd, target, ...flags] = args;
   if(cmd!=='install' || !['claude-code','antigravity','codex'].includes(target)) error('Invalid command or target. See --help.');
@@ -45,8 +45,16 @@ function main(args) {
   const dest=join(dir,'film-director');
   if(exists(dest))error('Refusing to overwrite: '+dest);
   if(dryRun){console.log('Would install '+dest);return 0;}
+  const source=join(root,'skills','film-director');
+  function checkSource(path){
+    const stat=lstatSync(path);
+    if(stat.isSymbolicLink())error('Refusing source symlink: '+path);
+    if(stat.isDirectory())for(const entry of readdirSync(path))checkSource(join(path,entry));
+    else if(!stat.isFile())error('Refusing non-file source: '+path);
+  }
+  checkSource(source);
   mkdirSync(dir,{recursive:true});
-  cpSync(join(root,'skills','film-director'),dest,{recursive:true,force:false,errorOnExist:true,filter:src=>!src.includes('__pycache__')&&!src.endsWith('.pyc')});
+  cpSync(source,dest,{recursive:true,force:false,errorOnExist:true,filter:src=>!src.includes('__pycache__')&&!src.endsWith('.pyc')});
   console.log('Installed '+dest+'\nStart a new agent session and request film-director.');return 0;
 }
 try {process.exitCode=main(process.argv.slice(2));}catch(e){console.error('ERROR: '+e.message);process.exitCode=1;}

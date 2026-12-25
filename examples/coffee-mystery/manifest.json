@@ -143,7 +143,7 @@
       },
       {
         "field": "characters",
-        "value": "Mira (fictional example)",
+        "value": "[{\"id\": \"CHAR-01\", \"name\": \"Mira\"}]",
         "status": "open",
         "source": "Example only"
       },
@@ -167,7 +167,7 @@
       },
       {
         "field": "CHAR-01.voice",
-        "value": "{'mode': 'speaking', 'language': 'English', 'accent': 'Neutral international English', 'register': 'Middle register', 'timbre': 'Warm, slightly airy, never imitation', 'pace': 'Unhurried, brief 3-word line', 'diction': 'Clear and conversational', 'delivery': 'Soft, inward smile, gentle surprise'}",
+        "value": "{\"mode\": \"speaking\", \"language\": \"English\", \"accent\": \"Neutral international English\", \"register\": \"Middle register\", \"timbre\": \"Warm, slightly airy, never imitation\", \"pace\": \"Unhurried, brief 3-word line\", \"diction\": \"Clear and conversational\", \"delivery\": \"Soft, inward smile, gentle surprise\"}",
         "status": "open",
         "source": "Fictional sample"
       }
@@ -215,7 +215,7 @@
       "status": "planned",
       "rights_status": "original",
       "usage_constraints": "Do not insert real brands or protected media",
-      "creation_plan": "Create and writer-review original reference sheet before generating shots 1\u20134."
+      "creation_plan": "Create and writer-review original reference sheet before generating shots 1–4."
     },
     {
       "id": "ASSET-02",
@@ -315,7 +315,7 @@
       "generation": {
         "route": "reference_conditioned",
         "provider": "Writer to select approved engine",
-        "model_version": "Not selected \u2014 demonstration only",
+        "model_version": "Not selected — demonstration only",
         "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
         "clip_duration_ms": 4000,
         "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Mira lifts the tin lid; folded paper star slips into frame. CU, Eye-level, Locked, warm morning light. Match approved reference and state: Lid closed, hand approaching to Lid open; star on counter.",
@@ -365,7 +365,7 @@
       "generation": {
         "route": "reference_conditioned",
         "provider": "Writer to select approved engine",
-        "model_version": "Not selected \u2014 demonstration only",
+        "model_version": "Not selected — demonstration only",
         "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
         "clip_duration_ms": 4000,
         "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Mira looks from star to empty cup hook, then right toward shelf. MCU, Eye-level, Subtle pan right, warm morning light. Match approved reference and state: Eyes on star; tin open to Eyeline right; empty hook visible.",
@@ -416,7 +416,7 @@
       "generation": {
         "route": "reference_conditioned",
         "provider": "Writer to select approved engine",
-        "model_version": "Not selected \u2014 demonstration only",
+        "model_version": "Not selected — demonstration only",
         "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
         "clip_duration_ms": 4000,
         "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Reveal white cup with blue rim and matching star on low shelf; Mira slides cup forward. CU, Slight high angle, Gentle tilt down, warm morning light. Match approved reference and state: Cup hidden by shelf lip to Cup visible; matching star beside cup.",
@@ -463,11 +463,11 @@
         "A-03",
         "A-05"
       ],
-      "overlay": "Caption at 12.4\u201314.3s: There you are.",
+      "overlay": "Caption at 12.4–14.3s: There you are.",
       "generation": {
         "route": "reference_conditioned",
         "provider": "Writer to select approved engine",
-        "model_version": "Not selected \u2014 demonstration only",
+        "model_version": "Not selected — demonstration only",
         "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
         "clip_duration_ms": 3000,
         "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Mira raises cup, eyebrow lifts and she smiles softly. MCU, Eye-level, Locked, warm morning light. Match approved reference and state: Cup in hand; expression curious to Cup held; smile, then hold.",
