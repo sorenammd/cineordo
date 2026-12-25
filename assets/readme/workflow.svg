@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="452" viewBox="0 0 1440 452" role="img" aria-labelledby="title">
+<title id="title">Six stages from screenwriter intake through approval-gated handoff</title>
+<rect width="1440" height="452" rx="22" fill="#101d30"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="40" y="54" fill="#38d6c0" font-size="16" font-weight="700" letter-spacing="3">THE DIRECTOR'S WORKFLOW</text>
+<text x="40" y="99" fill="#f2f7f9" font-size="34" font-weight="700">Creative decisions first. Production instructions second.</text>
+<g fill="#172b40" stroke="#476071" stroke-width="1.5">
+<rect x="40" y="137" width="424" height="112" rx="14"/><rect x="508" y="137" width="424" height="112" rx="14"/><rect x="976" y="137" width="424" height="112" rx="14"/>
+<rect x="40" y="288" width="424" height="112" rx="14"/><rect x="508" y="288" width="424" height="112" rx="14"/><rect x="976" y="288" width="424" height="112" rx="14" stroke="#38d6c0" stroke-width="2"/></g>
+<g font-size="15" font-weight="bold" fill="#38d6c0"><text x="59" y="163">01 / INTAKE</text><text x="527" y="163">02 / STORY</text><text x="995" y="163">03 / CHARACTER</text><text x="59" y="314">04 / DIRECTION</text><text x="527" y="314">05 / POST &amp; AUDIO</text><text x="995" y="314">06 / QA &amp; HANDOFF</text></g>
+<g font-size="24" font-weight="bold" fill="#f3f8fa"><text x="59" y="199">Writer decisions</text><text x="527" y="199">Narrative &amp; screenplay</text><text x="995" y="199">Consistent identities</text><text x="59" y="350">Shots &amp; visual bible</text><text x="527" y="350">Edit, sound &amp; score</text><text x="995" y="350">Production manifest</text></g>
+<g font-size="17" fill="#a3bac8"><text x="59" y="226">Genre, platform, constraints, approvals</text><text x="527" y="226">Hook, beats, conflict, payoff, dialogue</text><text x="995" y="226">Face, age, wardrobe, voice, references</text><text x="59" y="377">Blocking, lighting, camera, storyboard</text><text x="527" y="377">Timing, cues, ambience, original music</text><text x="995" y="377">Validate, review, separately authorize</text></g>
+<g fill="#38d6c0"><path d="M479 184h14v-6l11 9-11 9v-6h-14z"/><path d="M947 184h14v-6l11 9-11 9v-6h-14z"/><path d="M479 335h14v-6l11 9-11 9v-6h-14z"/><path d="M947 335h14v-6l11 9-11 9v-6h-14z"/></g>
+<path d="M1188 249v18H252v21" fill="none" stroke="#38d6c0" stroke-width="2" opacity=".65" stroke-dasharray="5 5"/><path d="M245 281l7 8 7-8z" fill="#38d6c0"/>
+<text x="40" y="432" font-size="14" fill="#91a9b8">The author can revise or reject a proposed decision at any stage. Generation is a separate, authorized step.</text>
+</g></svg>
