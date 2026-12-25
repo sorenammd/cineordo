@@ -9,7 +9,7 @@ Film Studio Kit turns a writer's brief into a creative and technical handoff, wi
 npx skills add sorenammd/film-studio-kit --skill film-director
 ```
 
-No Python or third-party runtime dependency is required. The optional Node.js CLI can also be installed directly from the GitHub release tarball. For example:
+No Python or third-party runtime dependency is required. The Node.js CLI is published on [npm](https://www.npmjs.com/package/film-studio-kit). Install with `npx film-studio-kit install codex`, `npx film-studio-kit install antigravity`, or `npx film-studio-kit install claude-code`. The pinned GitHub release tarball also works:
 
 ```sh
 npx --yes --package=https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-0.3.0.tgz film-studio-kit install codex

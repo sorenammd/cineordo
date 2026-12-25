@@ -19,8 +19,15 @@ explicitly in chat; do not generate video until the writer approves.
 
 ## Node.js installer without any third-party dependency
 
-Until the npm Registry package is live, the public GitHub release tarball is
-the supported download source. Use it with npm or npx:
+The package is published on the [npm Registry](https://www.npmjs.com/package/film-studio-kit). Install directly with npm or npx:
+
+```sh
+npx film-studio-kit install codex
+npx film-studio-kit install antigravity
+npx film-studio-kit install claude-code
+```
+
+For a pinned, independently downloadable artifact, the GitHub release tarball also works:
 
 ```sh
 npx --yes --package=https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-0.3.0.tgz film-studio-kit install codex
@@ -32,8 +39,7 @@ Append `--project /path/to/project`, `--global` for deliberate personal
 installation, or `--dry-run` to preview. The installer refuses overwrite
 and symlink destinations. Alternatively, install the package into a project
 using `npm install --save-dev <tarball-url>`, then run `npx film-studio-kit install codex`.
-After npm Registry publication has been verified, the shorter
-`npx film-studio-kit install codex` works without first fetching the tarball.
+Direct registry installation of version 0.3.0 has been verified.
 Use `npx film-studio-kit validate path/to/manifest.json` after installation.
 The verifier is semantic, not full JSON Schema validation.
 
