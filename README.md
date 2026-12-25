@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="assets/readme/hero.svg" alt="Film Studio Kit — from the first story spark to a production-ready plan" width="100%">
+  <img src="assets/readme/studio-hero.jpg" alt="Photorealistic cinema camera, film slate and warm studio lighting" width="100%">
 </p>
+
+<h1 align="center">Film Studio Kit</h1>
 
 <div align="center">
 
@@ -153,9 +155,9 @@ The generation-handoff role translates the approved creative plan into provider-
 
 ## See a complete example
 
-**The Morning Cup** is a fictional, original 15-second cozy-comedy mystery for vertical Instagram Reels. A paper star falls out of a tin, Mira follows the clue, and discovers her missing cup. Its four storyboard panels below illustrate the written plan, not produced video or generated reference assets.
+**The Morning Cup** is a fictional, original 15-second cozy-comedy mystery for vertical Instagram Reels. A paper star falls out of a tin, Mira follows the clue, and discovers her missing cup. The four AI-generated, photorealistic storyboard panels below visualize the written plan. They are promotional planning illustrations, not produced video, approved character references, or a change to the example’s original stylized 3D art direction.
 
-<img src="assets/readme/storyboard.svg" alt="Illustrated four-shot storyboard: paper star, barista noticing an empty hook, cup on shelf, barista smiling" width="100%">
+<img src="assets/readme/morning-cup-storyboard.jpg" alt="AI-generated photorealistic four-shot storyboard: paper star, barista noticing an empty hook, cup on shelf, barista smiling" width="100%">
 
 | Time | Story function | Shot and sound |
 |---|---|---|
@@ -250,7 +252,7 @@ film-studio-kit/
 ├── docs/                    # Platform installation guide
 ├── scripts/                 # Role synchronization and packaging
 ├── tests/                   # Positive and negative validation tests
-└── assets/                  # Branding and README illustrations
+└── assets/                  # Branding and cinematic README imagery
 ```
 
 ## Design principles and boundaries
