@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "film-studio-kit",
+  "version": "0.3.0",
+  "description": "Writer-led AI film preproduction, character continuity, cinematic shot planning, sound design and a structured production handoff.",
+  "author": {
+    "name": "Film Studio Kit contributors",
+    "url": "https://github.com/sorenammd/film-studio-kit"
+  },
+  "homepage": "https://github.com/sorenammd/film-studio-kit",
+  "repository": "https://github.com/sorenammd/film-studio-kit",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Film Studio Kit",
+        "shortDescription": "Film preproduction studio",
+        "longDescription": "Writer-led AI film preproduction, character continuity, cinematic shot planning, sound design and a structured production handoff. No media generation, remote services, credentials or automatic publication.",
+        "developerName": "Film Studio Kit contributors",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://github.com/sorenammd/film-studio-kit",
+        "supportURL": "https://github.com/sorenammd/film-studio-kit/issues",
+        "defaultPrompt": [
+          "Use film-director. Interview me as the screenwriter before drafting a production plan."
+        ],
+        "brandColor": "#17283E",
+        "logo": "./assets/logo.svg",
+        "composerIcon": "./assets/logo.svg"
+      },
+      "publication": {
+        "release_notes": "Self-contained skills, Node.js tooling and native Claude Code and Antigravity packages."
+      }
+    }
+  }
+}

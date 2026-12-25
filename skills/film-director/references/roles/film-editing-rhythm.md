@@ -1,0 +1,9 @@
+# Edit architecture
+Use the canonical runtime budget and a sequential master timeline. Plan cuts because the viewer needs new information, reaction, emphasis, visual contrast or a deliberate rhythm shift; avoid random transition effects. 
+Pick shot duration by action comprehension, dialogue read, emotion, and platform; preserve breaths, pauses and reaction when useful. Check message and title-card readability at target size and on mute; not every video needs constant fast cuts. 
+Track continuity cuts, match-on-action, eyeline, cutaways, sound bridges, J-cuts/L-cuts, jump cuts (when motivated), fades/dissolves and deliberate discontinuity. List visual cuts and audio overlap separately. For master timing, shot start_ms/end_ms must be contiguous and cover runtime exactly; dissolve handles/audio tails use source handles and separate cues, not duplicated timeline duration. 
+Make cutdowns as separate versions with re-evaluated hooks, story logic, voiceover, crops, and CTA; do not just speed up or crop the master. Record color/graphics/VFX and delivery checks. 
+Deliver edit decision list, source handles, transitions with purpose, platform variants, captions schedule and QC checks.
+
+
+Paths in this role are relative to this file; the director skill root is two levels above.

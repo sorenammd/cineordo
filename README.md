@@ -3,13 +3,25 @@
 
 Film Studio Kit turns a writer's brief into a creative and technical handoff, without collapsing literature, directing and AI prompting into one oversized prompt.
 
+## Install
+
+```sh
+npx skills add sorenammd/film-studio-kit --skill film-director
+```
+
+No Python or third-party runtime dependency is required. The optional Node.js CLI can also be installed directly from the GitHub release tarball. For example:
+
+```sh
+npx --yes --package=https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-0.3.0.tgz film-studio-kit install codex
+```
+
 ## Platform support
 
 | Platform | Release package |
 |---|---|
 | Claude chat | Standalone skill ZIP |
-| Claude Code | `.claude/skills/` workspace ZIP or local installer |
-| Antigravity / Codex | `.agents/skills/` workspace ZIP or local installer |
+| Claude Code | Native marketplace plugin or npm/npx installer |
+| Antigravity / Codex | Native Antigravity plugin, Skills.sh or npm/npx workspace installer |
 | ChatGPT | Standalone skill ZIP or portable plugin ZIP, when supported |
 
 See the [installation guide](docs/platform-installation.md) and [Releases](https://github.com/sorenammd/film-studio-kit/releases).
@@ -50,13 +62,34 @@ The kit asks the **screenwriter** to make or explicitly delegate important choic
 - `skills/film-director/assets/`: writer intake (Markdown + JSON), narrative/production and QA templates, shot/cue/asset CSVs, JSON schema.
 - `skills/film-director/references/`: research evidence, genre/format playbook, model adapter rules, handoff contract.
 - `examples/coffee-mystery/`: fictional 15-second example (plan, manifest, shot list, sound cues and QA).
-- `skills/film-director/scripts/validate_manifest.py`: standard-library semantic checks, optional full JSON Schema validation via installed `jsonschema`.
+- `skills/film-director/scripts/validate-manifest.mjs`: zero-dependency Node.js semantic validator; optional Python full-schema validation via installed `jsonschema`.
 - `tests/test_manifest.py`: positive/negative behavioral checks.
 Run:
 ```sh
-python skills/film-director/scripts/validate_manifest.py examples/coffee-mystery/manifest.json
-python -m unittest discover -s tests -v
+node skills/film-director/scripts/validate-manifest.mjs examples/coffee-mystery/manifest.json
+npm test
 # Optional if jsonschema is installed:
 python skills/film-director/scripts/validate_manifest.py examples/coffee-mystery/manifest.json --schema
 ```
 Research reference snapshot: 2026-12-25. Verify changing platform and model policies when planning a real production. Creative choices remain author-owned; validation is not cinematic quality assurance or legal clearance. Released under the MIT license. No media generation, subscriptions or external service are required for the preproduction kit.
+
+Native Claude Code plugin (recent versions):
+
+```text
+/plugin install film-studio-kit --marketplace sorenammd/film-studio-kit
+```
+
+Native Antigravity plugin:
+
+```sh
+agy plugin install https://github.com/sorenammd/film-studio-kit
+```
+
+## Distribution maintenance
+
+Generate the self-contained reference roles after editing modular skills:
+`npm run sync-roles`. The `skills/film-director` directory is itself a
+complete, portable skill. The optional Python scripts from v0.2.0 are kept
+for backward compatibility only; normal installation uses the Node CLI or
+native platform import. See the installation guide for the current
+registry and Marketplace status.

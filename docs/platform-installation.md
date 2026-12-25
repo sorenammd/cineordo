@@ -1,86 +1,95 @@
-# Install Film Studio Kit on Claude, Antigravity or ChatGPT/Codex
+# Install Film Studio Kit
 
-All packages are English and use the open Agent Skills format. The self-contained
-`film-director` skill includes the other 15 production roles as local references,
-assets, schema and validator. This avoids relying on cross-skill file access in
-hosted products. The modular source remains in `skills/` for advanced local use.
-Choose **one** installation method for a given project; duplicate skill names can
-cause confusing discovery. Read the contents of any skill before enabling it.
+The kit is a zero-dependency Agent Skills project: one entry skill with 15
+specialist role references and 16 modular source skills. Node.js 18+ is
+needed only for the optional CLI and its verifier. No Python, API key,
+background service, postinstall script, or video-generation permission is
+required for normal skill installation or use.
 
-## Claude (web / desktop chat)
-
-Download `film-director-claude-chatgpt-v0.2.0.zip` from Releases. In Claude,
-enable code execution and file creation if necessary; use Customize > Skills
-(or the current Plugins & Skills area) > create/upload skill. Upload the ZIP
-as one skill. Then ask: “Use film-director. Interview me as the screenwriter
-first. Do not generate video yet.” If your organization disables uploads,
-use the fallback below. See [Claude help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
-
-## Claude Code
-
-From a clone of this repository, run the local installer against an existing
-project (no global settings changed unless you explicitly choose global):
+## One-command skill installation (Skills.sh)
 
 ```sh
-python3 scripts/install_skill.py claude-code --project /path/to/project --dry-run
-python3 scripts/install_skill.py claude-code --project /path/to/project
+npx skills add sorenammd/film-studio-kit --skill film-director
 ```
 
-Alternatively extract `film-studio-kit-claude-code-v0.2.0.zip` into a project
-after checking that `.claude/skills/film-director` does not exist. Start a new
-session and invoke `/film-director`. The installer refuses to overwrite
-existing skills. For personal scope add `--global` (writes to ~/.claude/skills).
-See [Claude Code documentation](https://code.claude.com/docs/en/skills).
+Select your supported agent in the interactive installer. This installs the
+self-contained skill, not just a single Markdown file. Use the skill name
+explicitly in chat; do not generate video until the writer approves.
+[Skills.sh CLI documentation](https://www.skills.sh/docs/cli).
 
-## Google Antigravity and Codex
+## Node.js installer without any third-party dependency
 
-Both discover project skills in `.agents/skills/`. Choose your own project:
+Until the npm Registry package is live, the public GitHub release tarball is
+the supported download source. Use it with npm or npx:
 
 ```sh
-python3 scripts/install_skill.py antigravity --project /path/to/project
-# or:
-python3 scripts/install_skill.py codex --project /path/to/project
+npx --yes --package=https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-0.3.0.tgz film-studio-kit install codex
+npx --yes --package=https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-0.3.0.tgz film-studio-kit install antigravity
+npx --yes --package=https://github.com/sorenammd/film-studio-kit/releases/download/v0.3.0/film-studio-kit-0.3.0.tgz film-studio-kit install claude-code
 ```
 
-Alternatively extract `film-studio-kit-antigravity-codex-v0.2.0.zip` into the
-project if the destination skill does not exist. For a global skill, use
-`--global` (writes to ~/.agents/skills). Antigravity: invoke `/film-director`;
-Codex: invoke `$film-director` or explicitly request the skill in plain language.
-Restart or refresh skill discovery if needed. See [Antigravity agent skills](https://antigravity.google/docs/skills/)
-and [OpenAI Codex workflow examples](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex).
+Append `--project /path/to/project`, `--global` for deliberate personal
+installation, or `--dry-run` to preview. The installer refuses overwrite
+and symlink destinations. Alternatively, install the package into a project
+using `npm install --save-dev <tarball-url>`, then run `npx film-studio-kit install codex`.
+After npm Registry publication has been verified, the shorter
+`npx film-studio-kit install codex` works without first fetching the tarball.
+Use `npx film-studio-kit validate path/to/manifest.json` after installation.
+The verifier is semantic, not full JSON Schema validation.
 
-## ChatGPT
-
-For personal Skills uploads, use Plugins > Skills > Add > Upload from your
-computer, and select `film-director-claude-chatgpt-v0.2.0.zip`. Where personal
-plugin ZIP import is enabled, you can instead choose Plugins > Add ZIP file
-and use `film-studio-kit-chatgpt-plugin-v0.2.0.zip`. Do not install both if they
-would expose the same skill. Availability and scanning depend on your account.
-The plugin uses a portable root manifest, one self-contained skill and no
-MCP service, authentication, hooks, external uploads or automatic generation.
-These are GitHub downloads, not an approved public listing in the ChatGPT
-Plugin Directory. See [ChatGPT skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
-and [OpenAI plugin packaging](https://developers.openai.com/plugins/build/plugins).
-
-## Manual chat fallback
-
-If native installation is unavailable, extract the standalone ZIP, attach
-its SKILL.md, intake questionnaire and supporting Markdown files as needed,
-and paste the invocation above. The agent must explicitly report any
-unavailable tools and keep the handoff in draft until verified.
-Do not paste private project or character files into a service without
-permission. No paid generation or publication is triggered by this kit.
-
-## Build your own packages
+## Native Claude Code plugin
 
 ```sh
-python3 scripts/package_platforms.py --out dist
-python3 -m unittest discover -s tests -v
+claude plugin marketplace add sorenammd/film-studio-kit
+claude plugin install film-studio-kit@film-studio-kit-marketplace
 ```
 
-The ZIPs are built by a local Python script; only standard library modules
-are required. The self-contained roles keep all references under the
-skill root. The installer does not contact any service or change credentials.
-Platform layout is verified against vendor documentation as of 2026-12-25;
-hosted installation/invocation is subject to account availability and has
-not been live-installed during packaging.
+In Claude Code chat, invoke `/film-studio-kit:film-director`. The plugin can
+also be installed from an approved custom marketplace. No official Anthropic
+Marketplace listing is claimed. [Install Claude plugins](https://code.claude.com/docs/en/plugins/install).
+For Claude chat, upload `film-director-claude-chatgpt-v0.3.0.zip` via
+Customize/Skills or Plugins & Skills, depending on your account.
+[Claude Skills help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+## Native Google Antigravity plugin
+
+```sh
+agy plugin install https://github.com/sorenammd/film-studio-kit
+```
+
+Or import `film-studio-kit-antigravity-plugin-v0.3.0.zip` if your client
+supports local plugin bundles. Otherwise unpack it and use `agy plugin install ./film-studio-kit`
+with the actual extracted directory. Invoke `/film-director`.
+The GitHub repository contains the native manifest, icon and skills.
+The Google Marketplace partner catalog is a separate approval process.
+[Antigravity plugin documentation](https://antigravity.google/docs/build-plugins/).
+
+## ChatGPT and Codex
+
+Download `film-studio-kit-chatgpt-plugin-v0.3.0.zip` and in ChatGPT web,
+use Plugins > Add ZIP file wherever private plugin import is available.
+Alternatively upload the standalone `film-director-claude-chatgpt-v0.3.0.zip`
+in Plugins > Skills > Add > Upload from your computer.
+Codex also supports the CLI or the Skills.sh method above. Account access,
+scanning and organization policy can affect imports. This is a
+skills-only distributable plugin, not an approved directory listing.
+[OpenAI plugin packaging](https://developers.openai.com/plugins/build/plugins)
+and [ChatGPT skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+
+## Manual fallback and validation
+
+Extract the standalone archive if native import isn't available. Attach the
+main SKILL.md plus the local reference files needed for the selected task,
+or put them in a workspace accessible to the agent. In chat say, “Use
+film-director. Interview me as the screenwriter first. Do not generate video yet.”
+If no shell or Node.js is available, record the checks as unrun.
+Validation checks format and consistency, not artistic quality, rights
+clearance or authorization to generate video.
+
+```sh
+npm test
+node skills/film-director/scripts/validate-manifest.mjs examples/coffee-mystery/manifest.json
+```
+
+The Python validator remains optional for full JSON Schema checking; no
+Python is needed for the Node installer, semantic checks, or native plugin.

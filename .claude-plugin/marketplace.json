@@ -1,0 +1,17 @@
+{
+  "name": "film-studio-kit-marketplace",
+  "owner": {
+    "name": "Film Studio Kit contributors"
+  },
+  "metadata": {
+    "description": "Open-source filmmaking preproduction skills"
+  },
+  "plugins": [
+    {
+      "name": "film-studio-kit",
+      "source": "./",
+      "description": "Writer-led AI film preproduction, character continuity, cinematic shot planning, sound design and a structured production handoff.",
+      "version": "0.3.0"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse, json, re, tempfile, shutil, zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 def files(directory):
     return sorted(p for p in directory.rglob("*") if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc")
@@ -16,28 +16,7 @@ def write_zip(base, output, prefix=""):
         assert z.testzip() is None
 
 def make_single(target):
-    shutil.copytree(ROOT / "skills/film-director", target)
-    roles = target / "references/roles"
-    roles.mkdir()
-    for skill in sorted((ROOT / "skills").glob("film-*")):
-        if skill.name == "film-director": continue
-        text = (skill / "SKILL.md").read_text()
-        text = re.sub(r"^---\n.*?\n---\n+", "", text, count=1, flags=re.S)
-        text = text.replace("../film-director/assets/", "../../assets/")
-        text = text.replace("../film-director/references/", "../")
-        text = text.replace("skills/film-director/scripts/validate_manifest.py", "../../scripts/validate_manifest.py")
-        text += "\n\nPaths in this role are relative to this file; the director skill root is two levels above.\n"
-        (roles / (skill.name + ".md")).write_text(text)
-    director = target / "SKILL.md"
-    text = director.read_text()
-    text = text.replace("Use all relevant", "Use all relevant")
-    text = text.replace("# Film Director — preproduction supervisor", "# Film Director — portable preproduction supervisor\n\nThis standalone skill includes all 15 specialist roles as local reference files. Read only the roles needed, using the links below; do not assume separately installed skills are available. All paths below are inside this skill.")
-    for p in sorted(roles.glob("*.md")):
-        text = text.replace(f"`{p.stem}`", f"[{p.stem}](references/roles/{p.name})")
-    text += "\n\n## Specialist role index\n" + "\n".join(f"- [{p.stem}](references/roles/{p.name})" for p in sorted(roles.glob("*.md"))) + "\n"
-    text += "\nIf available, run the bundled validator at `scripts/validate_manifest.py` using the actual skill root and the manifest path. If no shell or filesystem is available, produce a draft and label mechanical checks unrun. Never claim a clean test without observing it.\n"
-    director.write_text(text)
-    shutil.copy2(ROOT / "LICENSE", target / "LICENSE")
+    shutil.copytree(ROOT / "skills/film-director", target, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
 
 def build(out):
     out.mkdir(parents=True, exist_ok=True)
@@ -55,23 +34,8 @@ def build(out):
         plugin = base / "plugin"
         shutil.copytree(portable, plugin / "skills/film-director")
         shutil.copy2(ROOT / "LICENSE", plugin / "LICENSE")
-        manifest = {
-            "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-            "name": "film-studio-kit",
-            "version": VERSION,
-            "description": "Writer-led film preproduction, character continuity, shot planning, audio and production QA.",
-            "repository": "https://github.com/sorenammd/film-studio-kit",
-            "license": "MIT",
-            "extensions": {"com.openai": {"interface": {
-                "displayName": "Film Studio Kit",
-                "shortDescription": "Plan films and AI video before generation.",
-                "longDescription": "One director skill with fifteen specialist roles, templates and a local manifest validator.",
-                "developerName": "Film Studio Kit contributors",
-                "defaultPrompt": ["Use film-director. Interview me as the screenwriter before drafting a production plan."],
-                "category": "Productivity"
-            }}}
-        }
-        (plugin / "plugin.json").write_text(json.dumps(manifest, indent=2) + "\n")
+        shutil.copy2(ROOT / "plugin.json", plugin / "plugin.json")
+        shutil.copytree(ROOT / "assets", plugin / "assets")
         write_zip(plugin, out / f"film-studio-kit-chatgpt-plugin-v{VERSION}.zip")
         # Canonical independent roles for advanced users.
         write_zip(ROOT / "skills", out / f"film-studio-kit-modular-skills-v{VERSION}.zip", "skills/")

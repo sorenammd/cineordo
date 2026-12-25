@@ -1,0 +1,23 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "film-studio-kit",
+  "displayName": "Film Studio Kit",
+  "version": "0.3.0",
+  "description": "Writer-led AI film preproduction, character continuity, cinematic shot planning, sound design and a structured production handoff.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use film-director. Interview me as the screenwriter before drafting a production plan."
+  ],
+  "author": {
+    "name": "Film Studio Kit contributors",
+    "url": "https://github.com/sorenammd/film-studio-kit"
+  },
+  "homepage": "https://github.com/sorenammd/film-studio-kit",
+  "repository": "https://github.com/sorenammd/film-studio-kit",
+  "license": "MIT",
+  "keywords": [
+    "filmmaking",
+    "screenwriting",
+    "ai-video"
+  ]
+}
