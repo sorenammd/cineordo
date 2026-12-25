@@ -1,0 +1,586 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "coffee-mystery-demo",
+  "version": "0.1-example",
+  "status": "draft",
+  "brief": {
+    "concept": "A barista opens a coffee tin and finds a paper star that leads to a missing cup. A second star on the cup makes the small mystery warm rather than supernatural.",
+    "objective": "Entertain with a tiny mystery and gentle payoff.",
+    "audience": "General audience, mobile viewers 16+.",
+    "platform": "Instagram",
+    "placement": "organic Reels",
+    "genre": "Mystery / cozy comedy",
+    "narrative_style": "Linear micro-story, visual-first",
+    "visual_style": "Stylized original 3D stop-motion inspired, warm ceramic textures",
+    "tone": "Curious, warm and lightly playful",
+    "language": "English, one spoken line",
+    "runtime_ms": 15000,
+    "aspect_ratio": "9:16",
+    "content_boundaries": "Family-friendly, no real person or brand",
+    "ending_intent": "Resolve the mystery through a visual reveal; no CTA.",
+    "audio_policy": "Original sound only; spoken line with captions; very light original score.",
+    "hook": "A paper star suddenly slides out from beneath a lid as the barista opens the tin.",
+    "budget_constraints": "No paid generation authorized; planning only.",
+    "accessibility": "Caption speech and meaningful sound; story understandable muted.",
+    "reference_policy": "Original fictional synthetic assets only; planned references created before footage."
+  },
+  "writer_decisions": {
+    "state": "open",
+    "log": [
+      {
+        "field": "concept",
+        "value": "A barista opens a coffee tin and finds a paper star that leads to a missing cup. A second star on the cup makes the small mystery warm rather than supernatural.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "objective",
+        "value": "Entertain with a tiny mystery and gentle payoff.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "audience",
+        "value": "General audience, mobile viewers 16+.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "platform",
+        "value": "Instagram",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "placement",
+        "value": "organic Reels",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "genre",
+        "value": "Mystery / cozy comedy",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "narrative_style",
+        "value": "Linear micro-story, visual-first",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "visual_style",
+        "value": "Stylized original 3D stop-motion inspired, warm ceramic textures",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "tone",
+        "value": "Curious, warm and lightly playful",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "language",
+        "value": "English, one spoken line",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "runtime_ms",
+        "value": "15000",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "aspect_ratio",
+        "value": "9:16",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "content_boundaries",
+        "value": "Family-friendly, no real person or brand",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "ending_intent",
+        "value": "Resolve the mystery through a visual reveal; no CTA.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "audio_policy",
+        "value": "Original sound only; spoken line with captions; very light original score.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "hook",
+        "value": "A paper star suddenly slides out from beneath a lid as the barista opens the tin.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "budget_constraints",
+        "value": "No paid generation authorized; planning only.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "accessibility",
+        "value": "Caption speech and meaningful sound; story understandable muted.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "reference_policy",
+        "value": "Original fictional synthetic assets only; planned references created before footage.",
+        "status": "open",
+        "source": "Fictional sample; no writer approval claimed"
+      },
+      {
+        "field": "characters",
+        "value": "Mira (fictional example)",
+        "status": "open",
+        "source": "Example only"
+      },
+      {
+        "field": "CHAR-01.age",
+        "value": "32 years, adult",
+        "status": "open",
+        "source": "Fictional sample"
+      },
+      {
+        "field": "CHAR-01.face",
+        "value": "Oval face, medium brown complexion, dark hazel eyes, short dark curls, small freckle on left cheek",
+        "status": "open",
+        "source": "Fictional sample"
+      },
+      {
+        "field": "CHAR-01.body",
+        "value": "Average height, sturdy build, relaxed shoulders",
+        "status": "open",
+        "source": "Fictional sample"
+      },
+      {
+        "field": "CHAR-01.voice",
+        "value": "{'mode': 'speaking', 'language': 'English', 'accent': 'Neutral international English', 'register': 'Middle register', 'timbre': 'Warm, slightly airy, never imitation', 'pace': 'Unhurried, brief 3-word line', 'diction': 'Clear and conversational', 'delivery': 'Soft, inward smile, gentle surprise'}",
+        "status": "open",
+        "source": "Fictional sample"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "CHAR-01",
+      "name": "Mira",
+      "identity_type": "fictional",
+      "age": "32 years, adult",
+      "face": "Oval face, medium brown complexion, dark hazel eyes, short dark curls, small freckle on left cheek",
+      "body": "Average height, sturdy build, relaxed shoulders",
+      "wardrobe": "Teal apron, cream rolled-sleeve shirt, charcoal trousers",
+      "behavior": "Careful movements, quick amused eyebrow lift, curious steady gaze",
+      "motivation": "Find the missing morning cup",
+      "arc": "Puzzled to delighted",
+      "voice": {
+        "mode": "speaking",
+        "language": "English",
+        "accent": "Neutral international English",
+        "register": "Middle register",
+        "timbre": "Warm, slightly airy, never imitation",
+        "pace": "Unhurried, brief 3-word line",
+        "diction": "Clear and conversational",
+        "delivery": "Soft, inward smile, gentle surprise"
+      },
+      "invariants": [
+        "Left cheek freckle, curls, teal apron, cream shirt",
+        "Original warm voice, same identity"
+      ],
+      "reference_ids": [
+        "ASSET-01"
+      ],
+      "rights_status": "original"
+    }
+  ],
+  "assets": [
+    {
+      "id": "ASSET-01",
+      "type": "character_reference",
+      "description": "Mira model sheet: front, profile, three-quarter, neutral smile",
+      "locator": null,
+      "provenance": "Original fictional project design, not a third-party reference",
+      "status": "planned",
+      "rights_status": "original",
+      "usage_constraints": "Do not insert real brands or protected media",
+      "creation_plan": "Create and writer-review original reference sheet before generating shots 1\u20134."
+    },
+    {
+      "id": "ASSET-02",
+      "type": "prop_reference",
+      "description": "White ceramic cup with blue rim; kraft tin and folded yellow star",
+      "locator": null,
+      "provenance": "Original fictional project design, not a third-party reference",
+      "status": "planned",
+      "rights_status": "original",
+      "usage_constraints": "Do not insert real brands or protected media",
+      "creation_plan": "Create original consistent prop sheet before generating shots."
+    }
+  ],
+  "beats": [
+    {
+      "id": "BEAT-01",
+      "start_ms": 0,
+      "end_ms": 4000,
+      "purpose": "Hook",
+      "event": "A star falls into view as tin opens",
+      "payoff": "Question: why is the star here?"
+    },
+    {
+      "id": "BEAT-02",
+      "start_ms": 4000,
+      "end_ms": 8000,
+      "purpose": "Search",
+      "event": "Mira sees empty cup hook and follows star",
+      "payoff": "Clue links tin to absent cup"
+    },
+    {
+      "id": "BEAT-03",
+      "start_ms": 8000,
+      "end_ms": 12000,
+      "purpose": "Reveal",
+      "event": "Tilt reveals missing cup hiding on shelf with matching star",
+      "payoff": "Mystery resolved visually"
+    },
+    {
+      "id": "BEAT-04",
+      "start_ms": 12000,
+      "end_ms": 15000,
+      "purpose": "Emotional ending",
+      "event": "Mira smiles and says There you are",
+      "payoff": "Gentle delight, resolved"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SC-01",
+      "title": "The morning cup",
+      "location": "Tiny original coffee counter",
+      "time_of_day": "Early morning",
+      "purpose": "A mundane missing cup becomes an affectionate tiny mystery",
+      "blocking": "Mira center-left facing counter; tin at left, empty hook center, cup on low shelf to right; screen-left to screen-right glance. Maintain camera on customer side.",
+      "visual_bible": "Cream walls, teal apron accent, warm window key camera right, honey wood, matte ceramic, stable soft shadow."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01-01",
+      "scene_id": "SC-01",
+      "beat_id": "BEAT-01",
+      "start_ms": 0,
+      "end_ms": 4000,
+      "purpose": "Reveal hook",
+      "action": "Mira lifts the tin lid; folded paper star slips into frame.",
+      "character_ids": [
+        "CHAR-01"
+      ],
+      "reference_ids": [
+        "ASSET-01",
+        "ASSET-02"
+      ],
+      "camera": {
+        "size": "CU",
+        "angle": "Eye-level",
+        "lens_intent": "Normal close framing",
+        "framing": "Vertical composition, main subject central safe area",
+        "movement": "Locked",
+        "focus": "Subject of action, soft background",
+        "lighting": "Warm morning window right, soft shadows unchanged"
+      },
+      "blocking": "Hands at left tin; face off the top edge",
+      "start_state": "Lid closed, hand approaching",
+      "end_state": "Lid open; star on counter",
+      "storyboard_start": "Lid closed, hand approaching",
+      "storyboard_end": "Lid open; star on counter",
+      "transition_in": "Open on hook",
+      "transition_out": "Hard cut motivated by next clue",
+      "audio_cue_ids": [
+        "A-01",
+        "A-02",
+        "A-03"
+      ],
+      "overlay": "None",
+      "generation": {
+        "route": "reference_conditioned",
+        "provider": "Writer to select approved engine",
+        "model_version": "Not selected \u2014 demonstration only",
+        "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
+        "clip_duration_ms": 4000,
+        "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Mira lifts the tin lid; folded paper star slips into frame. CU, Eye-level, Locked, warm morning light. Match approved reference and state: Lid closed, hand approaching to Lid open; star on counter.",
+        "fallback": "Create matching original stills and animate simple motion in post. Add Foley and original voice in edit.",
+        "pre_generation_dependencies": [
+          "ASSET-01",
+          "ASSET-02"
+        ]
+      }
+    },
+    {
+      "id": "S01-02",
+      "scene_id": "SC-01",
+      "beat_id": "BEAT-02",
+      "start_ms": 4000,
+      "end_ms": 8000,
+      "purpose": "Show question",
+      "action": "Mira looks from star to empty cup hook, then right toward shelf.",
+      "character_ids": [
+        "CHAR-01"
+      ],
+      "reference_ids": [
+        "ASSET-01",
+        "ASSET-02"
+      ],
+      "camera": {
+        "size": "MCU",
+        "angle": "Eye-level",
+        "lens_intent": "Normal",
+        "framing": "Vertical composition, main subject central safe area",
+        "movement": "Subtle pan right",
+        "focus": "Subject of action, soft background",
+        "lighting": "Warm morning window right, soft shadows unchanged"
+      },
+      "blocking": "Mira remains on left; eyeline right",
+      "start_state": "Eyes on star; tin open",
+      "end_state": "Eyeline right; empty hook visible",
+      "storyboard_start": "Eyes on star; tin open",
+      "storyboard_end": "Eyeline right; empty hook visible",
+      "transition_in": "Motivated hard cut",
+      "transition_out": "Hard cut motivated by next clue",
+      "audio_cue_ids": [
+        "A-01",
+        "A-03"
+      ],
+      "overlay": "None",
+      "generation": {
+        "route": "reference_conditioned",
+        "provider": "Writer to select approved engine",
+        "model_version": "Not selected \u2014 demonstration only",
+        "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
+        "clip_duration_ms": 4000,
+        "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Mira looks from star to empty cup hook, then right toward shelf. MCU, Eye-level, Subtle pan right, warm morning light. Match approved reference and state: Eyes on star; tin open to Eyeline right; empty hook visible.",
+        "fallback": "Create matching original stills and animate simple motion in post. Add Foley and original voice in edit.",
+        "pre_generation_dependencies": [
+          "ASSET-01",
+          "ASSET-02"
+        ]
+      }
+    },
+    {
+      "id": "S01-03",
+      "scene_id": "SC-01",
+      "beat_id": "BEAT-03",
+      "start_ms": 8000,
+      "end_ms": 12000,
+      "purpose": "Resolve visual mystery",
+      "action": "Reveal white cup with blue rim and matching star on low shelf; Mira slides cup forward.",
+      "character_ids": [
+        "CHAR-01"
+      ],
+      "reference_ids": [
+        "ASSET-01",
+        "ASSET-02"
+      ],
+      "camera": {
+        "size": "CU",
+        "angle": "Slight high angle",
+        "lens_intent": "Normal detail",
+        "framing": "Vertical composition, main subject central safe area",
+        "movement": "Gentle tilt down",
+        "focus": "Subject of action, soft background",
+        "lighting": "Warm morning window right, soft shadows unchanged"
+      },
+      "blocking": "Shelf to right; hand moves cup forward",
+      "start_state": "Cup hidden by shelf lip",
+      "end_state": "Cup visible; matching star beside cup",
+      "storyboard_start": "Cup hidden by shelf lip",
+      "storyboard_end": "Cup visible; matching star beside cup",
+      "transition_in": "Motivated hard cut",
+      "transition_out": "Hard cut motivated by next clue",
+      "audio_cue_ids": [
+        "A-01",
+        "A-03",
+        "A-04"
+      ],
+      "overlay": "None",
+      "generation": {
+        "route": "reference_conditioned",
+        "provider": "Writer to select approved engine",
+        "model_version": "Not selected \u2014 demonstration only",
+        "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
+        "clip_duration_ms": 4000,
+        "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Reveal white cup with blue rim and matching star on low shelf; Mira slides cup forward. CU, Slight high angle, Gentle tilt down, warm morning light. Match approved reference and state: Cup hidden by shelf lip to Cup visible; matching star beside cup.",
+        "fallback": "Create matching original stills and animate simple motion in post. Add Foley and original voice in edit.",
+        "pre_generation_dependencies": [
+          "ASSET-01",
+          "ASSET-02"
+        ]
+      }
+    },
+    {
+      "id": "S01-04",
+      "scene_id": "SC-01",
+      "beat_id": "BEAT-04",
+      "start_ms": 12000,
+      "end_ms": 15000,
+      "purpose": "Emotional payoff",
+      "action": "Mira raises cup, eyebrow lifts and she smiles softly.",
+      "character_ids": [
+        "CHAR-01"
+      ],
+      "reference_ids": [
+        "ASSET-01",
+        "ASSET-02"
+      ],
+      "camera": {
+        "size": "MCU",
+        "angle": "Eye-level",
+        "lens_intent": "Normal",
+        "framing": "Vertical composition, main subject central safe area",
+        "movement": "Locked",
+        "focus": "Subject of action, soft background",
+        "lighting": "Warm morning window right, soft shadows unchanged"
+      },
+      "blocking": "Mira centered; cup in right hand",
+      "start_state": "Cup in hand; expression curious",
+      "end_state": "Cup held; smile, then hold",
+      "storyboard_start": "Cup in hand; expression curious",
+      "storyboard_end": "Cup held; smile, then hold",
+      "transition_in": "Motivated hard cut",
+      "transition_out": "End hold",
+      "audio_cue_ids": [
+        "A-01",
+        "A-03",
+        "A-05"
+      ],
+      "overlay": "Caption at 12.4\u201314.3s: There you are.",
+      "generation": {
+        "route": "reference_conditioned",
+        "provider": "Writer to select approved engine",
+        "model_version": "Not selected \u2014 demonstration only",
+        "capability_verification": "No live engine verified. Before actual generation verify reference conditioning, clip duration, ratio and audio support; otherwise use image-to-video or manual edit.",
+        "clip_duration_ms": 3000,
+        "prompt": "Original stylized 3D cozy cafe. Mira, consistent adult fictional character, teal apron and cream shirt. Mira raises cup, eyebrow lifts and she smiles softly. MCU, Eye-level, Locked, warm morning light. Match approved reference and state: Cup in hand; expression curious to Cup held; smile, then hold.",
+        "fallback": "Create matching original stills and animate simple motion in post. Add Foley and original voice in edit.",
+        "pre_generation_dependencies": [
+          "ASSET-01",
+          "ASSET-02"
+        ]
+      }
+    }
+  ],
+  "audio_cues": [
+    {
+      "id": "A-01",
+      "track": "ambience",
+      "start_ms": 0,
+      "end_ms": 15000,
+      "shot_anchor": "S01-01",
+      "description": "Quiet cafe room tone, faint window air",
+      "source": "Original planned recording or synthesis",
+      "asset_id": null,
+      "rights_status": "original",
+      "mix_intent": "Low under speech",
+      "fade_in_ms": 0,
+      "fade_out_ms": 150
+    },
+    {
+      "id": "A-02",
+      "track": "foley",
+      "start_ms": 600,
+      "end_ms": 2200,
+      "shot_anchor": "S01-01",
+      "description": "Small tin lid click, paper rustle",
+      "source": "Original planned recording or synthesis",
+      "asset_id": null,
+      "rights_status": "original",
+      "mix_intent": "Foreground transient",
+      "fade_in_ms": 0,
+      "fade_out_ms": 150
+    },
+    {
+      "id": "A-03",
+      "track": "music",
+      "start_ms": 3000,
+      "end_ms": 15000,
+      "shot_anchor": "S01-01",
+      "description": "Original soft plucked wood tone and light brushed percussion, gentle curiosity to warmth, no recognizable melody",
+      "source": "Original planned recording or synthesis",
+      "asset_id": null,
+      "rights_status": "original",
+      "mix_intent": "Very low; duck under dialogue",
+      "fade_in_ms": 0,
+      "fade_out_ms": 150
+    },
+    {
+      "id": "A-04",
+      "track": "foley",
+      "start_ms": 10000,
+      "end_ms": 11200,
+      "shot_anchor": "S01-03",
+      "description": "Cup slides gently on wood",
+      "source": "Original planned recording or synthesis",
+      "asset_id": null,
+      "rights_status": "original",
+      "mix_intent": "Clear reveal sync",
+      "fade_in_ms": 0,
+      "fade_out_ms": 150
+    },
+    {
+      "id": "A-05",
+      "track": "dialogue",
+      "start_ms": 12400,
+      "end_ms": 14300,
+      "shot_anchor": "S01-04",
+      "description": "Mira: There you are.",
+      "source": "Original planned recording or synthesis",
+      "asset_id": null,
+      "rights_status": "original",
+      "mix_intent": "Intelligible foreground",
+      "fade_in_ms": 0,
+      "fade_out_ms": 150
+    }
+  ],
+  "variants": [
+    {
+      "id": "VAR-01",
+      "platform": "Instagram",
+      "placement": "organic Reels",
+      "aspect_ratio": "9:16",
+      "runtime_ms": 15000,
+      "adaptation": "Original vertical master; verify UI safe zones at production",
+      "spec_source": "https://www.facebook.com/business/learn/lessons/create-fb-ig-reels",
+      "spec_checked_date": "2026-12-25",
+      "disclosure": "Check live platform AI-content disclosure requirements before release."
+    }
+  ],
+  "qa": {
+    "verdict": "not_reviewed",
+    "reviewer": "Example structural check only",
+    "issues": [
+      {
+        "severity": "blocker",
+        "evidence": "No real writer or chosen generator approval",
+        "fix": "Lock writer choices and select/verify engine before production",
+        "state": "open"
+      }
+    ],
+    "checks": [
+      "Contiguous 15s visual timeline, references resolved and audio in bounds."
+    ],
+    "limitations": [
+      "Reference files and audio are planned, not generated.",
+      "Creative and provider tests not performed."
+    ]
+  }
+}

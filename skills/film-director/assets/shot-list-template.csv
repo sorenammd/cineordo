@@ -1,0 +1,1 @@
+shot_id,scene_id,beat_id,start_ms,end_ms,purpose,subject_ids,action,shot_size,angle,lens_intent,framing,movement,focus,lighting,blocking,start_state,end_state,reference_ids,transition_in,transition_out,audio_cue_ids,overlay,route,clip_duration_ms,provider_prompt,fallback

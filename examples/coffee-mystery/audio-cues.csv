@@ -1,0 +1,6 @@
+id,track,start_ms,end_ms,shot_anchor,description,source,asset_id,rights_status,mix_intent,fade_in_ms,fade_out_ms
+A-01,ambience,0,15000,S01-01,"Quiet cafe room tone, faint window air",Original planned recording or synthesis,,original,Low under speech,0,150
+A-02,foley,600,2200,S01-01,"Small tin lid click, paper rustle",Original planned recording or synthesis,,original,Foreground transient,0,150
+A-03,music,3000,15000,S01-01,"Original soft plucked wood tone and light brushed percussion, gentle curiosity to warmth, no recognizable melody",Original planned recording or synthesis,,original,Very low; duck under dialogue,0,150
+A-04,foley,10000,11200,S01-03,Cup slides gently on wood,Original planned recording or synthesis,,original,Clear reveal sync,0,150
+A-05,dialogue,12400,14300,S01-04,Mira: There you are.,Original planned recording or synthesis,,original,Intelligible foreground,0,150

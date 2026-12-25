@@ -1,0 +1,5 @@
+shot_id,scene,beat,start_ms,end_ms,purpose,action,camera_size,movement,reference_ids,audio_cue_ids,overlay
+S01-01,SC-01,BEAT-01,0,4000,Reveal hook,Mira lifts the tin lid; folded paper star slips into frame.,CU,Locked,"ASSET-01,ASSET-02","A-01,A-02,A-03",None
+S01-02,SC-01,BEAT-02,4000,8000,Show question,"Mira looks from star to empty cup hook, then right toward shelf.",MCU,Subtle pan right,"ASSET-01,ASSET-02","A-01,A-03",None
+S01-03,SC-01,BEAT-03,8000,12000,Resolve visual mystery,Reveal white cup with blue rim and matching star on low shelf; Mira slides cup forward.,CU,Gentle tilt down,"ASSET-01,ASSET-02","A-01,A-03,A-04",None
+S01-04,SC-01,BEAT-04,12000,15000,Emotional payoff,"Mira raises cup, eyebrow lifts and she smiles softly.",MCU,Locked,"ASSET-01,ASSET-02","A-01,A-03,A-05",Caption at 12.4–14.3s: There you are.

@@ -1,0 +1,2 @@
+# Contributing
+Use English and the portable Agent Skills format. Keep descriptions precise, instructions short and shared contracts in the director's assets/references. Add primary source links and date for changing technical or platform claims. Do not copy third-party manuals, scripts, protected music or private assets. Add positive and negative tests when changing the manifest. Run the example validator and unittest suite before proposing a change.

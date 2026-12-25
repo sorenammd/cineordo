@@ -1,0 +1,28 @@
+# Research synthesis — 2026-12-25 
+A focused evidence review across filmmaking craft, distribution, generator practice, accessibility, and rights. Sources are primary or direct practitioner/official guidance. This is not a systematic academic review or a live ranking. The kit contains new instructions, not copies of source manuals.
+
+| Research area | Source (checked 2026-12-25) | Design consequence |
+|---|---|---|
+| Skill architecture | [Agent Skills overview](https://agentskills.io/home) | Use a separate discovery description and on-demand SKILL.md per role; references/templates loaded only as needed. |
+| Screenwriting | [Academy Nicholl resources](https://www.oscars.org/nicholl/screenwriting-resources) | Literary master-scene screenplay separate from camera-heavy production script; formatting is conventional not universally fixed. |
+| Camera and blocking | [ASC Shot Craft](https://theasc.com/article/shot-craft-where-do-you-put-the-camera/) | Motivated camera position relative to action and emotional focus; block before camera choices. |
+| Production coverage | [Adobe shot list](https://www.adobe.com/creativecloud/video/discover/shot-list) and [storyboarding](https://www.adobe.com/creativecloud/video/discover/storyboarding.html) | Use shot IDs, shot purpose, camera and coverage; annotated panels guide production and edit. |
+| Technical scripts | [Adobe shooting scripts](https://www.adobe.com/creativecloud/video/discover/shooting-script.html) | Record shot-specific props, camera and light; separate preproduction from literary draft. |
+| Continuity | [Adobe continuity editing](https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html) | Validate eyeline, axis, match cuts and sound bridges; deliberate discontinuities justified. |
+| Paid video | [Google ABCD playbook](https://www.thinkwithgoogle.com/_qs/documents/15987/ABCDs_PDFPlaybook_April2022_Final.pdf) | Attention, brand, connection, direction as creative checks, not a universal narrative requirement. |
+| Short-form | [TikTok creative best practices](https://ads.tiktok.com/resources/help/article/creative-best-practices?lang=en), [Creative Codes](https://ads.tiktok.com/business/en-US/creative-codes) | Test opening, central promise and action on ads; vertical safe-zone and sound planning; don't impose ad structure on all genres. |
+| Instagram Reels | [Meta Reels creative lessons](https://www.facebook.com/business/learn/lessons/create-fb-ig-reels), [placement specs](https://en-gb.facebook.com/business/ads-guide/update/video/instagram-reels) | 9:16 and key elements in safe zone; refresh official rules per organic/paid placement. |
+| YouTube | [Shorts classification](https://support.google.com/youtube/answer/15424877), [engagement analytics](https://creatoracademy.youtube.com/page/lesson/engagement-analytics) | At review, square/vertical up to three minutes generally qualifies; confirm current rules. Retention informs testing, not proof of causal hook impact. |
+| Live trends | [TikTok Next 2026 report](https://ads.tiktok.com/business/en-US/next?tt4b_lang_redirect=1) | Platform forecast emphasizes unfiltered process, curiosity/discovery and perceived value or emotional relevance. These are platform marketing hypotheses, not universal audience facts; test culturally and by genre. |
+| Generation | [Google video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide), [best practices](https://docs.cloud.google.com/gemini/platform/models/video/best-practice) | Separate motion, scene and audio directions; check actual provider settings and reference continuity. |
+| Generation | [Runway image-to-video](https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide), [text-to-video](https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide) | Reference image defines appearance; motion language and selective iteration, distinct text-to-video prompt. |
+| Accessibility | [W3C WAI AV accessibility](https://www.w3.org/WAI/media/av/), [captions](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded) | Caption meaningful sounds and speaker identity, accessible visual alternatives and readable timing. |
+| Sound delivery | [EBU R 128](https://tech.ebu.ch/publications/r128/) | -23 LUFS is a specific broadcast recommendation, not a universal social-video setting. Check destination. |
+| Music rights | [U.S. Copyright Office sound recording/composition](https://www.copyright.gov/register/pa-sr.html) | Composition and recording rights differ; use only original or approved assets, do not reconstruct protected works. Obtain local advice if needed. |
+| AI labeling | [YouTube disclosure](https://support.google.com/youtube/answer/14328491) | Check destination and audience disclosure; preserve accurate provenance and labels. |
+
+## Trend card format
+Date; country/language; format; audience; source URL; actual observed pattern; whether official recommendation, forecast, observed evidence or hypothesis; why it fits this brief; constraints; test metric and sample plan. 
+2026 baseline: try an original transparent process/BTS hook for brands where it makes sense, curiosity-led discovery where story rewards it, and concrete demonstration or emotional payoff rather than generic spectacle. Test against another plausibly stronger original hook. No claim that any concept will go viral. 
+## Refresh
+Before each new project re-check current destination specs, actual model features and trend evidence as applicable. If no browsing access, label stale/unknown. Avoid copying existing video/music sequences; concepts can inform new original work.
